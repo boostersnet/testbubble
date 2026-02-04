@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bubble Shooter Complete</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="game-wrap">
+      <header>
+        <h1>Bubble Shooter Complete</h1>
+        <div class="hud">
+          <div class="stat">Score: <span id="score">0</span></div>
+          <div class="stat">Shots: <span id="shots">0</span></div>
+          <button id="restart">Restart</button>
+        </div>
+      </header>
+      <main>
+        <canvas id="game" width="720" height="900"></canvas>
+        <aside>
+          <h2>How to play</h2>
+          <ul>
+            <li>Move your mouse to aim the launcher.</li>
+            <li>Click to fire bubbles.</li>
+            <li>Match 3+ same colors to pop them.</li>
+            <li>Clear all bubbles to win.</li>
+          </ul>
+          <div class="status" id="status">Ready to pop!</div>
+          <div class="next">
+            <span>Next bubble</span>
+            <div class="next-bubble" id="nextBubble"></div>
+          </div>
+        </aside>
+      </main>
+      <footer>
+        <p>Tip: Use the wall bounces for tricky angles.</p>
+      </footer>
+    </div>
+    <script src="game.js"></script>
+  </body>
+</html>
